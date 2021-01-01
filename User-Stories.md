@@ -50,3 +50,8 @@ As a User
 So that I can keep my information secure
 I would like to be able to sign out
 ```
+```
+As a User
+If I try to access user or product info when not logged in
+I would like to be redirected to the login page
+```
