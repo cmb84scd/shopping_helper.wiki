@@ -55,3 +55,33 @@ As a User
 If I try to access user or product info when not logged in
 I would like to be redirected to the login page
 ```
+```
+As a User
+So that I know what items I need to buy
+I would like to be able to see them on a separate list
+```
+```
+As a User
+I have other items I want to buy
+I would like to be able to add them to my shopping list
+```
+```
+As a User
+I later realise need to buy more than one of some items
+I would like to be able to update the quantity required
+```
+```
+As a User
+I don't need to buy a particular item on this occasion
+I would like to be able to remove the item from my shopping list only
+```
+```
+As a User
+I don't want to be confused by duplicate items on my list
+So I would like not to be able to add a product if it is already on my shopping list
+```
+```
+As a User
+When adding items to my shopping list
+I would like the default quantity to be 1
+```
